@@ -35,7 +35,8 @@ class RegisterRequest extends FormRequest
                         ],
             "full_name" => [ "required", "string", "max:50" ],
             "phone_number" => [ "required", "string", "max:15" ],
-            "address" => [ "required", "string", "max:100" ]
+            "address" => [ "required", "string", "max:100" ],
+            "city" => [ "required", "string", "min:3", "max:20" ],
         ];
     }
 }

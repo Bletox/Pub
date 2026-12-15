@@ -10,7 +10,7 @@ class UserService {
 
     public function index() {
 
-        $users = User::with( "profile" )->get();
+        $users = User::with( "profile.city" )->get();
 
         return $users;
     }

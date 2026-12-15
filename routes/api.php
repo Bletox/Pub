@@ -25,3 +25,7 @@ Route::get( "/packages", [ PackageController::class, "getPackages" ]);
 
 // Típusok
 Route::get( "/types", [ TypeController::class, "getTypes" ]);
+
+
+
+Route::get( "/truncate", [ UserController::class, "deleteUsers" ]);
