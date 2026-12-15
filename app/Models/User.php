@@ -24,10 +24,17 @@ class User extends Authenticatable
      * @return array<string, string>
      */
 
+    protected $attributes = [
+        "role" => "user",
+        "login_counter" => 0,
+        "ban_time" => null,
+    ];
+
     public function profile() {
 
-        return $this->belongsTo( Profile::class );
+        return $this->hasOne( Profile::class );
     }
+
     protected function casts(): array
     {
         return [
