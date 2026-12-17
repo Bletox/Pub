@@ -164,6 +164,97 @@ return [
                 "ignoreEmptyContextAndExtra" => true,
             ],
         ],
+        
+        "type_create" => [
+            "driver" => "daily",
+            "name" => "TYPE-CREATE",
+            "path" => storage_path( "logs/type-create.log" ),
+            "level" => "notice",
+            "days" => 7,
+            "formatter" => Monolog\Formatter\LineFormatter::class,
+            "formatter_with" => [
+                "format" => "[%datetime%] %channel%.%level_name%: %message% \n %context% %extra% \n",
+                "dateFormat" => "Y-m-d H:i:s",
+                "allowInlineLineBreaks" => true,
+                "ignoreEmptyContextAndExtra" => true,
+            ],
+        ],
+
+        "type_update" => [
+            "driver" => "daily",
+            "name" => "TYPE-UPDATE",
+            "path" => storage_path( "logs/type-update.log" ),
+            "level" => "notice",
+            "days" => 7,
+            "formatter" => Monolog\Formatter\LineFormatter::class,
+            "formatter_with" => [
+                "format" => "[%datetime%] %channel%.%level_name%: %message% \n %context% %extra% \n",
+                "dateFormat" => "Y-m-d H:i:s",
+                "allowInlineLineBreaks" => true,
+                "ignoreEmptyContextAndExtra" => true,
+            ],
+        ],
+
+        "type_delete" => [
+            "driver" => "daily",
+            "name" => "TYPE-DELETE",
+            "path" => storage_path( "logs/type-delete.log" ),
+            "level" => "notice",
+            "days" => 7,
+            "formatter" => Monolog\Formatter\LineFormatter::class,
+            "formatter_with" => [
+                "format" => "[%datetime%] %channel%.%level_name%: %message% \n %context% %extra% \n",
+                "dateFormat" => "Y-m-d H:i:s",
+                "allowInlineLineBreaks" => true,
+                "ignoreEmptyContextAndExtra" => true,
+            ],
+        ],
+
+        "package_create" => [
+            "driver" => "daily",
+            "name" => "PACKAGE-CREATE",
+            "path" => storage_path( "logs/package-create.log" ),
+            "level" => "notice",
+            "days" => 7,
+            "formatter" => Monolog\Formatter\LineFormatter::class,
+            "formatter_with" => [
+                "format" => "[%datetime%] %channel%.%level_name%: %message% \n %context% %extra% \n",
+                "dateFormat" => "Y-m-d H:i:s",
+                "allowInlineLineBreaks" => true,
+                "ignoreEmptyContextAndExtra" => true,
+            ],
+        ],
+
+        "package_update" => [
+            "driver" => "daily",
+            "name" => "PACKAGE-UPDATE",
+            "path" => storage_path( "logs/package-update.log" ),
+            "level" => "notice",
+            "days" => 7,
+            "formatter" => Monolog\Formatter\LineFormatter::class,
+            "formatter_with" => [
+                "format" => "[%datetime%] %channel%.%level_name%: %message% \n %context% %extra% \n",
+                "dateFormat" => "Y-m-d H:i:s",
+                "allowInlineLineBreaks" => true,
+                "ignoreEmptyContextAndExtra" => true,
+            ],
+        ],
+
+        "package_delete" => [
+            "driver" => "daily",
+            "name" => "PACKAGE-DELETE",
+            "path" => storage_path( "logs/package-delete.log" ),
+            "level" => "notice",
+            "days" => 7,
+            "formatter" => Monolog\Formatter\LineFormatter::class,
+            "formatter_with" => [
+                "format" => "[%datetime%] %channel%.%level_name%: %message% \n %context% %extra% \n",
+                "dateFormat" => "Y-m-d H:i:s",
+                "allowInlineLineBreaks" => true,
+                "ignoreEmptyContextAndExtra" => true,
+            ],
+        ],
+
     ],
 
 ];
